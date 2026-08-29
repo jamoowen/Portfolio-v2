@@ -1,5 +1,0 @@
-{
-  "watch": ["server.js", "public/index.html"],
-  "ext": "js,html,css",
-  "exec": "node server.js"
-}
